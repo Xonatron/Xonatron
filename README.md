@@ -6,21 +6,22 @@ Matthew Doucette of [Xona Games](https://github.com/XonaGames), co-founded with 
 - [The Game](https://xona.com/thegame/) (PC) — the game...
 - [The Last Orb: Unclaimed 残珠](https://xona.com/lastorb/) (PC) — exploratory, casualized shmup
 - [Kakeru Engine](https://xona.com/engines/kakeru/) (MonoGame/C#) — proprietary retro-style game engine
-### Released Projects:
-- [Xona Music](https://xona.com/music/) — music compositions (2023 relaunch)
-- [Fractal Art](https://youtu.be/fpyS-u69-zs) v3 (PC)
-- [Fractal Art](https://youtu.be/1pK00KAIC9Q) v1 (PC)
-- [Random](https://xona.com/random) (PC) — "be random" game
+### Commercial Releases (Xona Games):
 - [Score Rush Extended 撃点](https://xona.com/scorerush/) (PS4) — dual-stick shmup
-- [Xonafish](https://xona.com/xonafish/) (PC) — chess engine (Stockfish 7 branch)
-- [Scaredy Ship](https://xona.com/scaredyship/) (PC) — avoidance game
-- [Color Crush](https://xona.com/colorcrush/) (PC) — block breaker
 - [Score Rush MP](https://xona.com/scorerush/html5/) (HTML5) — dual-stick shmup
 - [Score Rush](https://xona.com/scorerush/html5/) (HTML5) — dual-stick shmup
 - [Score Rush](https://xona.com/scorerush/x360/) (X360) — dual-stick shmup
 - [Decimation X3](https://xona.com/decimationx3/) (X360) — fixed shmup
 - [Decimation X2](https://xona.com/decimationx2/) (Windows Phone) — fixed shmup
 - [Decimation X](https://xona.com/decimationx/) (X360) — fixed shmup
+### Non-Commercial Releases:
+- [Xona Music](https://xona.com/music/) — music compositions (2023 relaunch)
+- [Fractal Art](https://youtu.be/fpyS-u69-zs) v3 (PC)
+- [Fractal Art](https://youtu.be/1pK00KAIC9Q) v1 (PC)
+- [Random](https://xona.com/random) (PC) — "be random" game
+- [Xonafish](https://xona.com/xonafish/) (PC) — chess engine (Stockfish 7 branch)
+- [Scaredy Ship](https://xona.com/scaredyship/) (PC) — avoidance game
+- [Color Crush](https://xona.com/colorcrush/) (PC) — block breaker
 - [Domain Hacks](https://xona.com/domainhacks/) (Web) — domain name search
 - [To Be Continued...](https://xona.com/tbc/) (PC) — real-time graphics demo
 - [WipeOut](https://xona.com/wipeout/) (PC) — Reversi/Othello AI
