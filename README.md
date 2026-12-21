@@ -26,7 +26,7 @@ Matthew Doucette of [Xona Games](https://github.com/XonaGames), co-founded with 
 - [To Be Continued...](https://xona.com/tbc/) (PC) — real-time graphics demo
 - [WipeOut](https://xona.com/wipeout/) (PC) — Reversi/Othello AI
 - [Xona Music](https://xona.com/2006/07/23.html) — music compositions (2006 initial launch)
-### Unfinished Commercial Products (Xona Games + Xona.com):
+### Unfinished Commercial Products:
 - [Score Rush Extended 撃点](https://xona.com/scorerush/) (Xbox One) — dual-stick shmup
 - [Decimation X4](https://xona.com/decimationx4/) (XB1/PS4/PC) — fixed shmup
 - [Decimation X3.5](https://xona.com/decimationx3.5/) (XB1/PS4/PC) — fixed shmup
