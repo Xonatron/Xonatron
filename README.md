@@ -6,7 +6,7 @@ Matthew Doucette of [Xona Games](https://github.com/XonaGames), co-founded with 
 - [The Game](https://xona.com/thegame/) (PC) — the game...
 - [The Last Orb: Unclaimed 残珠](https://xona.com/lastorb/) (PC) — exploratory, casualized shmup
 - [Kakeru Engine](https://xona.com/engines/kakeru/) (MonoGame/C#) — proprietary retro-style game engine
-### Commercial Releases (Xona Games):
+### Commercial Releases:
 - [Score Rush Extended 撃点](https://xona.com/scorerush/) (PS4) — dual-stick shmup
 - [Score Rush MP](https://xona.com/scorerush/html5/) (HTML5) — dual-stick shmup
 - [Score Rush](https://xona.com/scorerush/html5/) (HTML5) — dual-stick shmup
